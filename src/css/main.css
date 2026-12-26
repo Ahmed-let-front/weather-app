@@ -2,18 +2,22 @@
 @custom-variant hover (&:hover);
 @import "@fontsource-variable/dm-sans";
 @import "@fontsource-variable/bricolage-grotesque";
+@import "./tokens.css";
+
+@theme inline {
+  --color-neutral-900: var(--color-neutral-900);
+  --color-neutral-800: var(--color-neutral-800);
+  --color-neutral-700: var(--color-neutral-700);
+  --color-neutral-600: var(--color-neutral-600);
+  --color-neutral-300: var(--color-neutral-300);
+  --color-neutral-200: var(--color-neutral-200);
+  --color-neutral-0: var(--color-neutral-0);
+  --color-orange-500: var(--color-orange-500);
+  --color-blue-500: var(--color-blue-500);
+  --color-blue-700: var(--color-blue-700);
+}
 
 @theme {
-  --color-neutral-900: hsl(243, 96%, 9%);
-  --color-neutral-800: hsl(243, 27%, 20%);
-  --color-neutral-700: hsl(243, 23%, 24%);
-  --color-neutral-600: hsl(243, 23%, 30%);
-  --color-neutral-300: hsl(240, 6%, 70%);
-  --color-neutral-200: hsl(250, 6%, 84%);
-  --color-neutral-0: hsl(0, 0%, 100%);
-  --color-orange-500: hsl(28, 100%, 52%);
-  --color-blue-500: hsl(233, 67%, 56%);
-  --color-blue-700: hsl(248, 70%, 36%);
   --font-sans:
     "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-display:
